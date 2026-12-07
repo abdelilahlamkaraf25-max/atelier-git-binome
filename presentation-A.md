@@ -1,4 +1,4 @@
 Nom : Abdelilah Lamkaraf
-Filière : ...
+Filière : IDAWM
 Langage préféré : anglais
 Loisir : Gaming
